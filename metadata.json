@@ -1,0 +1,6 @@
+{
+  "name": "Document & Card Scanner",
+  "description": "Scan documents single and double-sided (voter cards in one page) and compress them to precise target file sizes (e.g. 50KB-200KB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
